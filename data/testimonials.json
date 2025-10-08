@@ -1,0 +1,40 @@
+{
+  "testimonials": [
+    {
+      "name": "John Martinez",
+      "role": "Homeowner",
+      "rating": 5,
+      "text": "Pinos Roofing did an amazing job on our roof replacement. Professional, timely, and the quality is outstanding. Highly recommend!"
+    },
+    {
+      "name": "Sarah Thompson",
+      "role": "Property Manager",
+      "rating": 5,
+      "text": "We use Pinos for all our properties. Their attention to detail and customer service is unmatched. They always go above and beyond."
+    },
+    {
+      "name": "Mike Roberts",
+      "role": "Business Owner",
+      "rating": 5,
+      "text": "Had them install metal siding on our commercial building. The transformation is incredible and the team was a pleasure to work with."
+    },
+    {
+      "name": "Lisa Garcia",
+      "role": "Homeowner",
+      "rating": 5,
+      "text": "Quick response to our emergency roof repair. They fixed the leak and even helped with our insurance claim. Truly exceptional service!"
+    },
+    {
+      "name": "David Chen",
+      "role": "Contractor",
+      "rating": 5,
+      "text": "As a contractor, I recommend Pinos Roofing to all my clients. Their craftsmanship and reliability are second to none in Delta."
+    },
+    {
+      "name": "Jennifer Wilson",
+      "role": "Homeowner",
+      "rating": 5,
+      "text": "From quote to completion, everything was seamless. Our new roof looks beautiful and we have peace of mind with their warranty."
+    }
+  ]
+}

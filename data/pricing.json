@@ -1,0 +1,47 @@
+{
+  "tiers": [
+    {
+      "name": "Starter",
+      "price": "$500",
+      "description": "Perfect for basic repairs and maintenance",
+      "features": [
+        "Roof inspection",
+        "Minor leak repairs",
+        "Gutter cleaning",
+        "Shingle replacement (up to 10)",
+        "1-year warranty",
+        "Emergency service available"
+      ]
+    },
+    {
+      "name": "Growth",
+      "price": "$8,000",
+      "description": "Ideal for major repairs and upgrades",
+      "popular": true,
+      "features": [
+        "Full roof inspection",
+        "Major repairs or partial replacement",
+        "Premium materials",
+        "Gutter system upgrade",
+        "10-year warranty",
+        "Priority emergency service",
+        "Free annual inspection"
+      ]
+    },
+    {
+      "name": "Enterprise",
+      "price": "$15,000",
+      "description": "Complete roof replacement and installation",
+      "features": [
+        "Complete roof replacement",
+        "Premium architectural shingles",
+        "Underlayment and ventilation",
+        "Gutter and downspout installation",
+        "25-year warranty",
+        "24/7 emergency service",
+        "Free annual inspections",
+        "Financing available"
+      ]
+    }
+  ]
+}
